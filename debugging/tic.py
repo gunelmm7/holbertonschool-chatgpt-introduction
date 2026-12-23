@@ -35,7 +35,7 @@ def tic_tac_toe():
         try:
             row = int(input("Enter row (0, 1, or 2) for player " + player + ": "))
             col = int(input("Enter column (0, 1, or 2) for player " + player + ": "))
-            if row not in [0, 1, 2] or col not in:
+            if row not in [0, 1, 2] or col not in [0, 1, 2] :
                 print("Invalid input! Row and column must be 0, 1, or 2.")
                 continue
         except ValueError:
